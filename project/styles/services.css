@@ -5,10 +5,10 @@
 
 .services-container {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 1rem;
-  margin: 1rem auto;
-  max-width: 900px;
+  margin: 3rem auto;
+  max-width: 500px;
 }
 
 .service {
@@ -25,13 +25,22 @@
 }
 
 .service h5 {
-    margin: 0.5rem 0;
+    margin: 0.2rem 0;
+    font-size: 1.5rem;
 }
 
 .services-section h3 {
-    margin: 2rem auto;
+    margin: 1rem auto;
 }
 
+.service p span {
+    font-weight: bold;
+}
+
+#other-repairs {
+    margin-bottom: 2rem;
+    font-size: 1.2rem;
+}
 
 .services-section a {
     color: #fff;
