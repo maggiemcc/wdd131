@@ -1,4 +1,4 @@
-@media screen and (min-width: 900px) {
+@media screen and (min-width: 950px) {
   header {
     display: flex;
     align-items: center;
@@ -27,9 +27,59 @@
     border-top: none;
   }
 
+  .hero {
+    max-height: 700px;
+  }
+
   .hero h1 {
     font-size: 8rem;
     bottom: 20px;
     max-width: 800px;
+  }
+
+  /* MAIN SECTION */
+  /* ABOUT US SECTION */
+  .about-us {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-gap: 1rem;
+    max-width: 800px;
+    margin: auto;
+    padding: 1rem;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+  }
+
+  .about-us img {
+    grid-column: 1;
+    grid-row: span 2;
+    max-height: 400px;
+    margin: auto;
+  }
+
+  .about-us h3 {
+    grid-column: 2;
+    grid-row: 1;
+    margin-bottom: 0;
+  }
+
+  .about-us p {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .bikes-section div {
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: auto;
+    margin-bottom: 1rem;
+    max-width: 1000px;
+  }
+
+  .bikes-section img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
   }
 }

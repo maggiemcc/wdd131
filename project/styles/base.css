@@ -1,7 +1,7 @@
 :root {
   --primary-color: #000;
   --second-color: #fff;
-  --accent-color: #D16500;
+  --accent-color: #d16500;
   --font-size: 2rem;
   --margin: auto;
   --border-radius: 10px;
@@ -20,6 +20,7 @@ body {
   max-width: 1400px;
   margin: var(--margin);
   text-align: left;
+  background: var(--primary-color);
 }
 
 header,
@@ -27,15 +28,18 @@ footer {
   padding: 1rem;
 }
 
-h1, h2 {
-    font-family: "Londrina Solid", sans-serif;
-    font-weight: 400;
-    font-size: 2rem;
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Londrina Solid", sans-serif;
+  font-weight: 400;
+  font-size: 2rem;
 }
 
+/* HEADER/NAVIGATION SECTION */
 header {
   color: var(--second-color);
-  background-color: var(--primary-color);
   display: grid;
   grid-gap: 1rem;
 }
@@ -87,23 +91,24 @@ nav ul li:hover {
   display: block;
 }
 
+/* HERO SECTION */
 .hero {
   position: relative;
-  max-height: 500px;
   contain: content;
+  background-color: var(--second-color);
 }
 
 .hero img {
   width: 100%;
   margin: 0;
   padding: 0;
-  
 }
 
 .hero h1 {
   position: absolute;
   color: var(--second-color);
   width: auto;
+  max-width: 600px;
   padding: 2%;
 }
 
@@ -119,13 +124,69 @@ nav ul li:hover {
   display: block;
 }
 
-
+/* MAIN SECTION */
 .main-section {
+  background-color: var(--second-color);
+}
+
+.about-us {
+  display: grid;
+  grid-template-columns: 1fr;
   padding: 1rem;
 }
 
-footer {
+.about-us img {
+  width: 100%;
+  max-width: 600px;
+  margin: auto;
+  margin-top: 1rem;
+}
+
+.about-us h3 {
+  grid-row: 1;
+  margin-bottom: 1rem;
+}
+
+.about-us p {
+  grid-row: 2;
+}
+
+.bikes-section {
   background-color: var(--primary-color);
+  color: white;
+  width: 100%;
+  padding: 1rem;
+  text-align: center;
+}
+
+.bikes-section div {
+  display: grid;
+  grid-template-columns: 1fr;
+  contain: content;
+  grid-gap: 1rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.bikes-section img {
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+}
+
+
+
+/* REFERENCES SECTION */
+.references, .references-section {
+  padding: 1rem;
+}
+
+.references a {
+  color: var(--primary-color);
+}
+
+/* FOOTER SECTION */
+footer {
   color: var(--second-color);
   display: grid;
   grid-template-columns: 1fr 1fr;
