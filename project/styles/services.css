@@ -1,0 +1,46 @@
+.services-section {
+  padding: 1rem;
+  text-align: center;
+}
+
+.services-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+  margin: 1rem auto;
+  max-width: 900px;
+}
+
+.service {
+    border: 1px solid #ccc;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 2px 3px 7px rgba(0, 0, 0, .4);
+}
+
+.service img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.service h5 {
+    margin: 0.5rem 0;
+}
+
+.services-section h3 {
+    margin: 2rem auto;
+}
+
+
+.services-section a {
+    color: #fff;
+    text-decoration: none;
+    background-color: #d16500;
+    padding: 0.5rem 2rem;
+    border-radius: 4px;
+}
+
+.services-section a:hover {
+    cursor: pointer;
+}
