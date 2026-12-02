@@ -30,8 +30,39 @@
     </header>
     <main>
         <section class="hero">
-            <img src="images/hero.webp" alt="hero image man riding motorcycle">
+            <img src="images/hero.webp" alt="hero image man riding motorcycle" loading="lazy">
             <h1>Adventure Powersports <span>Find your ride.</span></h1>
+        </section>
+
+        <section class="main-section contact-section">
+            <h2>Contact Us</h2>
+            <p>If you have any questions, please fill out the form below. We will get back to you as soon as possible.
+            </p>
+
+            <form method="get" action="review.html">
+                <fieldset class="contact-info">
+                    <legend>Your contact Information</legend>
+                    <label>Name <input type="text" id="usersname" name="usersname" required></label>
+                    <label>Email <span></span><input type="text" id="useremail" name="useremail" required></label>
+                    <label>Phone Number <span>(optional)</span><input type="text" id="userphone" name="userphone"></label>
+
+                </fieldset>
+                <fieldset class="subject">
+                    <legend>Reason for Contact</legend>
+                        <label><input type="radio" name="subject" value="services" id="services" required>Inquire about a Service</label>
+                        <label><input type="radio" name="subject" value="bikes" id="bikes" required>Inquire about a bike</label>
+                        <label><input type="radio" name="subject" value="appointment" id="appointment" required>Scheduling an appointment</label>
+                        <label><input type="radio" name="subject" value="other" id="other" required>Other</label>
+                </fieldset>
+
+
+                <fieldset class="message">
+                    <label>Message<textarea id="message" name="message" required></textarea></label>
+                </fieldset>
+
+                <input type="submit" value="Send Message">
+
+            </form>
         </section>
 
     </main>

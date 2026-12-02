@@ -128,11 +128,13 @@ nav ul li:hover {
 .main-section {
   background-color: var(--second-color);
 }
+.about-us {
+  padding:1rem;
+}
 
 .about-us, .services {
   display: grid;
   grid-template-columns: 1fr;
-  padding: 1rem;
 }
 
 .about-us img, .services img {
@@ -179,10 +181,102 @@ nav ul li:hover {
   text-decoration: none;
 }
 
+/* CONTACT SECTION */
+
+form {
+  background-color: var(--form-background-color);
+  min-height: 100px;
+  width: 100%;
+  max-width: 800px;
+  padding: 0.5rem;
+  margin: 1rem auto;
+  border-radius: 15px;
+  display: var(--display);
+  border: var(--border);
+  text-align: left;
+}
+
+fieldset {
+  border: none;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem;
+}
+
+fieldset:first-child {
+  margin-top: 0;
+}
+
+form legend,
+.subject label,
+.message label {
+  font-weight: bold;
+  text-align: left;
+}
+
+
+form label,
+form .subject label input[type="radio"],
+.installation input {
+  display: var(--display);
+}
+
+form .subject label {
+  display: block;
+  font-weight: normal;
+}
+
+input[type="text"] {
+  height: 55px;
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 5px;
+}
+
+.subject label,
+.message label {
+  margin-bottom: 0.5rem;
+}
+
+
+.subject input[type="radio"] {
+  margin: 10px;
+  padding: 0.5rem;
+  height: 25px;
+  width: 25px;
+  vertical-align: middle;
+}
+
+textarea {
+  margin-top: 1rem;
+  width: 100%;
+  min-height: 150px;
+  padding: .5rem;
+
+}
+
+input[type="text"]{
+  margin-bottom: 1rem;
+  padding: .5rem;
+}
+
+input[type="submit"] {
+  width: 90%;
+  height: 55px;
+  margin: 1rem auto;
+  display: var(--display);
+  background-color: var(--accent-color);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  max-width: 600px;
+  text-align: center;
+  cursor: pointer;
+}
 
 
 /* REFERENCES SECTION */
-.references, .references-section {
+.references, .references-section, .contact-section {
   padding: 1rem;
 }
 
