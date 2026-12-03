@@ -241,3 +241,14 @@ footer a {
   text-decoration: none;
   color: var(--second-color);
 }
+
+#pageVisits {
+  background-color: var(--second-color);
+}
+
+#pageVisits section {
+  text-align: center;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  box-shadow: 0px 3px 7px rgba(0, 0, 0, .4);
+}

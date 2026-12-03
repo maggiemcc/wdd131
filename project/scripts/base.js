@@ -7,9 +7,6 @@ navButton.addEventListener('click', () => {
     navList.classList.toggle('open');
 });
 
-// Local Storage for visits
-
-
 // Footer
 const today = new Date;
 let year = today.getFullYear();

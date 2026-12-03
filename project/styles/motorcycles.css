@@ -58,8 +58,9 @@ main #nav-list li:hover {
 }
 
 .card-info {
-    min-height: 140px;
+    min-height: 100px;
     margin: auto;
+    text-align: center;
 }
 
 .motorcycles-container section span {

@@ -1,48 +1,48 @@
 const bikes = [
     {
-        name: "Ducati Panigale",
+        name: "Panigale",
         company: "Ducati",
         image: "images/ducati-panigale.webp",
         price: "$27,000"
     },
     {
-        name: "Harley-Davidson CVO Breakout",
+        name: "CVO Breakout",
         company: "Harley-Davidson",
         image: "images/cvo-hd.webp",
         price: "$18,000"
     },
     {
-        name: "Honda CB400N",
+        name: "CB400N",
         company: "Honda",
         image: "images/honda-cb400n.webp",
         price: "$7,000"
     },
     {
-        name: "Honda CB350",
+        name: "CB350",
         company: "Honda",
         image: "images/honda-cb350.webp",
         price: "$8,000"
     },
     {
-        name: "Honda CBR500R",
+        name: "CBR500R",
         company: "Honda",
         image: "images/honda-cbr500r.webp",
         price: "$6,000"
     },
     {
-        name: "Ducati Scrambler",
+        name: "Scrambler",
         company: "Ducati",
         image: "images/ducati-scrambler.webp",
         price: "$10,000"
     },
     {
-        name: "Yamaha MT15",
+        name: "MT15",
         company: "Yamaha",
         image: "images/yamaha-mt15.webp",
         price: "$5,000"
     },
     {
-        name: "Yamaha R6",
+        name: "R6",
         company: "Yamaha",
         image: "images/yamaha-r6.webp",
         price: "$13,000"
