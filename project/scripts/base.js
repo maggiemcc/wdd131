@@ -22,8 +22,8 @@ const bikes = [
         price: "$27,000"
     },
     {
-        name: "Yamaha CVO Breakout",
-        company: "Yamaha",
+        name: "Harley-Davidson CVO Breakout",
+        company: "Harley-Davidson",
         image: "images/cvo-hd.webp",
         price: "$18,000"
     },
@@ -39,7 +39,7 @@ const bikes = [
         image: "images/honda-cb350.webp",
         price: "$8,000"
     },
-        {
+    {
         name: "Honda CBR500R",
         company: "Honda",
         image: "images/honda-cbr500r.webp",
@@ -68,10 +68,8 @@ const bikes = [
 
 let bikeGrid = document.querySelector(".motorcycles-container");
 
-// Create cards for each temple
-function createTempleCards(chosenbikes) {
 
-    // Clear HTML to not show duplicates
+function createBikeCards(chosenbikes) {
     bikeGrid.innerHTML = "";
 
     chosenbikes.forEach(bike => {
@@ -89,4 +87,29 @@ function createTempleCards(chosenbikes) {
     });
 }
 
-createTempleCards(bikes);
+createBikeCards(bikes);
+
+// Filter Bikes by Company
+document.querySelector("#all").addEventListener('click', () => {
+    createBikeCards(bikes);
+});
+
+document.querySelector("#yamaha").addEventListener('click', () => {
+    let yamahaBikes = bikes.filter(bike => bike.company === "Yamaha");
+    createBikeCards(yamahaBikes);
+});
+
+document.querySelector("#ducati").addEventListener('click', () => {
+    let ducatiBikes = bikes.filter(bike => bike.company === "Ducati");
+    createBikeCards(ducatiBikes);
+});
+
+document.querySelector("#harley-davidson").addEventListener('click', () => {
+    let harleyBikes = bikes.filter(bike => bike.company === "Harley-Davidson");
+    createBikeCards(harleyBikes);
+});
+
+document.querySelector("#honda").addEventListener('click', () => {
+    let hondaBikes = bikes.filter(bike => bike.company === "Honda");
+    createBikeCards(hondaBikes);
+});

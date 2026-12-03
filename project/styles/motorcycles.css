@@ -6,20 +6,60 @@
     margin-bottom: 1rem;
 }
 
+.filter-bikes {
+    margin-bottom: 2rem;
+    /* padding: 1rem; */
+    padding: 0;
+}
+
+main #nav-list {
+    list-style: none;
+    display: block;
+    text-align: center;
+    width: 100%;
+    background-color: #000;
+    border-radius: 8px;
+    margin: 0;
+    padding: 0;
+}
+
+main #nav-list li {
+    padding: 1rem;
+}
+
+main #nav-list li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+
+}
+
+main #nav-list li:hover {
+    background-color: #d16500;
+    font-weight: bold;
+}
+
 .motorcycles-container {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 1rem;
-    width: 100%;
 }
 
 .motorcycles-container section {
-    width: auto;
+    width: 100%;
     max-width: 400px;
     border: 1px solid #ccc;
     padding: 1rem;
     border-radius: 8px;
     box-shadow: 2px 3px 7px rgba(0, 0, 0, .4);
+    margin: auto;
+}
+
+.card-info {
+    min-height: 140px;
+    margin: auto;
 }
 
 .motorcycles-container section span {
@@ -28,8 +68,7 @@
 
 .motorcycles-container section img {
     width: 100%;
-    height: auto;
-    max-height: 195px;
+    height: 195px;
     object-fit: cover;
     object-position: center;
     margin-top: 1rem;

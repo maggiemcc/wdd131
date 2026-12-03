@@ -117,4 +117,27 @@
   grid-template-columns: 1fr 1fr 1fr;
   max-width: 900px;
 }
+
+/* MOTORCYCLES SECTION */
+main #nav-list {
+    list-style: none;
+    padding: .5rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    background-color: #000;
+    border-radius: 8px;
+
+
+}
+
+main #nav-list li:hover {
+    border-radius: 8px;
+}
+
+.motorcycles-container {
+    grid-template-columns: 1fr 1fr 1fr;
+}
 }
