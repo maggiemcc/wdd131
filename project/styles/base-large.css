@@ -1,3 +1,9 @@
+:root {
+  --grid-columns: 1fr 1fr 1fr;
+  --width: 100%;
+  --margin: auto;
+}
+
 @media screen and (min-width: 950px) {
   header {
     display: flex;
@@ -6,8 +12,8 @@
   }
 
   header h2 {
-  font-size: 2rem;
-}
+    font-size: 2rem;
+  }
 
   #menu {
     display: none;
@@ -17,7 +23,7 @@
     display: flex;
     flex-direction: row;
     justify-content: flex-end;
-    width: 100%;
+    width: var(--width);
   }
 
   nav a {
@@ -43,12 +49,13 @@
 
   /* MAIN SECTION */
   /* ABOUT US SECTION */
-  .about-us, .services {
+  .about-us,
+  .services {
     display: grid;
     grid-template-columns: 1fr 2fr;
     grid-gap: 1rem;
     max-width: 800px;
-    margin: auto;
+    margin: var(--margin);
     padding: 1rem;
   }
 
@@ -57,14 +64,24 @@
     row-gap: 0;
   }
 
-  .about-us img, .services img {
+  .about-us img,
+  .services img {
     grid-column: 1;
     grid-row: span 2;
     max-height: 400px;
-    margin: auto;
+    margin: var(--margin);
   }
 
-  .about-us h2, .services h2 {
+  .about-us img {
+  border-radius: 8px 0 0 8px;
+}
+
+.services img {
+  border-radius: 0 8px 8px 0;
+}
+
+  .about-us h2,
+  .services h2 {
     grid-column: 2;
     grid-row: 1;
     margin-bottom: 0;
@@ -73,25 +90,26 @@
   .services img {
     grid-column: 2;
   }
-  .about-us p, .services p {
+  .about-us p,
+  .services p {
     grid-column: 2;
     grid-row: 2;
   }
 
-  .services h2, .services p {
+  .services h2,
+  .services p {
     grid-column: 1;
   }
 
-
-  .bikes-section div {
-    grid-template-columns: 1fr 1fr 1fr;
-    margin: auto;
+  .bikes-section div:first-child {
+    grid-template-columns: var(--grid-columns);
+    margin: var(--margin);
     margin-bottom: 1rem;
     max-width: 1000px;
     order: 1;
   }
 
-  .bikes-section h3 {
+  .buy-sell {
     order: 2;
   }
 
@@ -102,42 +120,48 @@
     object-position: center;
   }
 
-  .contact-section, .motorcycles-section {
-   text-align: center;
+  .bikes-section img:first-child {
+    border-radius: 8px 0 0 8px;
+  }
+  .bikes-section img:last-child {
+    border-radius: 0 8px 8px 0;
+  }
+
+  .contact-section,
+  .motorcycles-section {
+    text-align: center;
   }
 
   form fieldset {
-    width: 100%;
+    width: var(--width);
     max-width: 600px;
-    margin: auto;
+    margin: var(--margin);
   }
 
   /* SERVICES SECTION */
   .services-container {
-  grid-template-columns: 1fr 1fr 1fr;
-  max-width: 900px;
-}
+    grid-template-columns: var(--grid-columns);
+    max-width: 900px;
+  }
 
-/* MOTORCYCLES SECTION */
-main #nav-list {
+  /* MOTORCYCLES SECTION */
+  #bikes-nav-list {
     list-style: none;
-    padding: .5rem 0;
+    padding: 0.5rem 0;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     text-align: center;
-    width: 100%;
+    width: var(--width);
     background-color: #000;
     border-radius: 8px;
+  }
 
-
-}
-
-main #nav-list li:hover {
+  #bikes-nav-list li:hover {
     border-radius: 8px;
-}
+  }
 
-.motorcycles-container {
-    grid-template-columns: 1fr 1fr 1fr;
-}
+  .motorcycles-container {
+    grid-template-columns: var(--grid-columns);
+  }
 }

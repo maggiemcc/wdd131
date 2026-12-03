@@ -4,7 +4,7 @@
   --accent-color: #d16500;
   --font-size: 2rem;
   --margin: auto;
-  --border-radius: 10px;
+  --width: 100%;
 }
 
 * {
@@ -14,7 +14,7 @@
 }
 
 body {
-  width: 100%;
+  width: var(--width);
   font-family: "Verdana", sans-serif;
   font-weight: 300;
   max-width: 1400px;
@@ -31,10 +31,11 @@ footer {
 h1,
 h2,
 h3,
-h4, h5 {
+h4,
+h5 {
   font-family: "Londrina Solid", sans-serif;
   font-weight: 400;
-  font-size: 2rem;
+  font-size: var(--font-size);
 }
 
 /* HEADER/NAVIGATION SECTION */
@@ -52,10 +53,10 @@ header div {
 header img {
   height: 50px;
   width: auto;
-  border: 3px solid white;
+  border: 3px solid var(--second-color);
   border-radius: 50%;
-  padding: 0 .4rem;
-  margin-right: .7rem;
+  padding: 0 0.4rem;
+  margin-right: 0.7rem;
 }
 
 header h2 {
@@ -64,7 +65,6 @@ header h2 {
 
 #menu {
   position: absolute;
-  /* top: 15px; */
   right: 20px;
   width: auto;
   height: 50px;
@@ -87,7 +87,6 @@ header h2 {
 nav ul {
   margin: var(--margin);
   list-style: none;
-
   display: flex;
   flex-direction: column;
 }
@@ -118,7 +117,7 @@ nav ul li:hover {
 }
 
 .hero img {
-  width: 100%;
+  width: var(--width);
   height: auto;
   margin: 0;
   padding: 0;
@@ -139,7 +138,7 @@ nav ul li:hover {
 
 .hero span {
   font-family: Verdana, Geneva, Tahoma, sans-serif;
-  font-size: 2rem;
+  font-size: var(--font-size);
   width: auto;
   display: block;
 }
@@ -149,79 +148,100 @@ nav ul li:hover {
   background-color: var(--second-color);
 }
 .about-us {
-  padding:1rem;
+  padding: 1rem;
 }
 
-.about-us, .services {
+.about-us,
+.services {
   display: grid;
   grid-template-columns: 1fr;
   padding: 1rem;
 }
 
-.about-us img, .services img {
-  width: 100%;
+.about-us img,
+.services img {
+  width: var(--width);
   max-width: 600px;
-  margin: auto;
+  margin: var(--margin);
   margin-top: 1rem;
 }
 
-.about-us h2, .services h2 {
+.about-us img,
+.services img {
+  border-radius: 0 0 8px 8px;
+}
+
+.about-us h2,
+.services h2 {
   grid-row: 1;
   margin-bottom: 1rem;
 }
 
-.about-us p, .services p {
+.about-us p,
+.services p {
   grid-row: 2;
 }
 
 .bikes-section {
   background-color: var(--primary-color);
-  color: white;
-  width: 100%;
+  color: var(--second-color);
+  width: var(--width);
   padding: 1rem;
   text-align: center;
   display: flex;
   flex-wrap: wrap;
-  width: 100%;
 }
 
-.bikes-section div {
+.bikes-section div:first-child {
   display: grid;
   grid-template-columns: 1fr;
   contain: content;
-  width: 100%;
+  width: var(--width);
   grid-gap: 1rem;
-  margin: auto;
+  margin: var(--margin);
   margin-top: 2rem;
   margin-bottom: 1rem;
   order: 2;
 }
 
 .bikes-section img {
-  width: 100%;
+  width: var(--width);
   max-width: 500px;
-  margin: auto;
-}
-.bikes-section h3 {
-    order: 1;
-    margin: 1rem auto;
-    width: 100%;
+  margin: var(--margin);
 }
 
-.bikes-section h3 a {
-  color: white;
+.bikes-section img:first-child {
+  border-radius: 8px 8px 0 0;
+}
+.bikes-section img:last-child {
+  border-radius: 0 0 8px 8px;
+}
+
+.buy-sell {
+  order: 1;
+  margin: 1rem auto;
+  width: var(--width);
+}
+
+.buy-sell h3 {
+  width: var(--width);
+  margin: 1rem auto;
+}
+
+.buy-sell h3 a {
+  color: var(--second-color);
   text-decoration: none;
 }
 
-.bikes-section h3 a:hover {
+.buy-sell h3 a:hover {
   background-color: var(--accent-color);
-  padding: 1rem;
+  padding: 0.6rem;
   border-radius: 10px;
 }
 
-
 /* REFERENCES SECTION */
-.references, .references-section {
+.references,
+.references-section {
   padding: 1rem;
 }
 
@@ -250,5 +270,5 @@ footer a {
   text-align: center;
   margin-bottom: 1rem;
   padding: 1rem;
-  box-shadow: 0px 3px 7px rgba(0, 0, 0, .4);
+  box-shadow: 0px 3px 7px rgba(0, 0, 0, 0.4);
 }

@@ -1,13 +1,21 @@
 /* CONTACT SECTION */
+:root {
+  --primary-color: #000;
+  --second-color: #fff;
+  --accent-color: #d16500;
+  --margin: auto;
+  --padding: 0.5rem;
+  --width: 100%;
+}
+
 .contact-section p {
   max-width: 900px;
-  margin: auto;
+  margin: var(--margin);
   margin-bottom: 2rem;
 }
 form {
-  background-color: var(--form-background-color);
   min-height: 100px;
-  width: 100%;
+  width: var(--width);
   max-width: 800px;
   padding: 1rem 0.5rem;
   margin: 1rem auto;
@@ -19,7 +27,7 @@ form {
 fieldset {
   border: none;
   margin-bottom: 0.5rem;
-  padding: 0.5rem;
+  padding: var(--padding);
   text-align: left;
 }
 
@@ -41,7 +49,7 @@ form .subject label {
 
 input[type="text"] {
   height: 55px;
-  width: 100%;
+  width: var(--width);
   margin: 0.5rem 0;
   padding: 5px;
 }
@@ -54,7 +62,7 @@ input[type="text"] {
 
 .subject input[type="radio"] {
   margin: 10px;
-  padding: 0.5rem;
+  padding: var(--padding);
   height: 25px;
   width: 25px;
   vertical-align: middle;
@@ -62,22 +70,22 @@ input[type="text"] {
 
 textarea {
   margin-top: 1rem;
-  width: 100%;
+  width: var(--width);
   min-height: 150px;
-  padding: .5rem;
+  padding: var(--padding);
 
 }
 
 input[type="text"]{
   margin-bottom: 1rem;
-  padding: .5rem;
+  padding: var(--padding);
 }
 
 input[type="submit"] {
   width: 90%;
   height: 55px;
   background-color: var(--accent-color);
-  color: #fff;
+  color: var(--second-color);
   font-family: "Londrina Solid", sans-serif;
   font-size: 1.7rem;
   font-weight: bold;
