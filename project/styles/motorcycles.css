@@ -78,10 +78,11 @@
 
 .motorcycles-container section img {
     width: var(--width);
-    height: 195px;
+    height: 200px;
     object-fit: cover;
     object-position: center;
     margin-top: 1rem;
     border-radius: 0 0 8px 8px;
+    background-color: var(--primary-color);
 }
 

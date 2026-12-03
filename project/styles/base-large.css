@@ -1,13 +1,13 @@
 :root {
-  --grid-columns: 1fr 1fr 1fr;
   --width: 100%;
   --margin: auto;
+  --align: center;
 }
 
 @media screen and (min-width: 950px) {
   header {
     display: flex;
-    align-items: center;
+    align-items: var(--align);
     justify-content: space-between;
   }
 
@@ -59,6 +59,12 @@
     padding: 1rem;
   }
 
+  .contact-confirmation {
+    text-align: var(--align);
+    max-width: 800px;
+    margin: var(--margin);
+  }
+
   .services {
     grid-template-columns: 2fr 1fr;
     row-gap: 0;
@@ -73,12 +79,12 @@
   }
 
   .about-us img {
-  border-radius: 8px 0 0 8px;
-}
+    border-radius: 8px 0 0 8px;
+  }
 
-.services img {
-  border-radius: 0 8px 8px 0;
-}
+  .services img {
+    border-radius: 0 8px 8px 0;
+  }
 
   .about-us h2,
   .services h2 {
@@ -102,7 +108,7 @@
   }
 
   .bikes-section div:first-child {
-    grid-template-columns: var(--grid-columns);
+    grid-template-columns: 1fr 1fr 1fr;
     margin: var(--margin);
     margin-bottom: 1rem;
     max-width: 1000px;
@@ -117,7 +123,7 @@
     width: 300px;
     height: 300px;
     object-fit: cover;
-    object-position: center;
+    object-position: var(--align);
   }
 
   .bikes-section img:first-child {
@@ -129,7 +135,7 @@
 
   .contact-section,
   .motorcycles-section {
-    text-align: center;
+    text-align: var(--align);
   }
 
   form fieldset {
@@ -140,7 +146,7 @@
 
   /* SERVICES SECTION */
   .services-container {
-    grid-template-columns: var(--grid-columns);
+    grid-template-columns: 1fr 1fr 1fr;
     max-width: 900px;
   }
 
@@ -150,8 +156,8 @@
     padding: 0.5rem 0;
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
-    text-align: center;
+    justify-content: var(--align);
+    text-align: var(--align);
     width: var(--width);
     background-color: #000;
     border-radius: 8px;
@@ -162,6 +168,26 @@
   }
 
   .motorcycles-container {
-    grid-template-columns: var(--grid-columns);
+    grid-template-columns: 1fr 1fr 1fr;
   }
+
+  .motorcycles-container section img {
+    height: 250px;
+  }
+
+  /* CONTACT CONFIRMATION SECTION */
+  .contact-confirmation {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 1rem;
+
+  /* text-align: center; */
+}
+
+.contact-confirmation h2 {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+
 }

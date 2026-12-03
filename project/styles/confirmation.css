@@ -1,0 +1,31 @@
+/* CONTACT CONFIRMATION SECTION */
+.contact-confirmation {
+  display: block;
+  text-align: center;
+}
+
+.contact-confirmation h2 {
+  margin-bottom: 0;
+}
+
+.contact-confirmation img {
+  width: 100%;
+  max-width: 350px;
+  margin: 2rem var(--margin);
+  border-radius: 8px;
+}
+
+.contact-confirmation div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+.contact-confirmation div p {
+  margin: 0.5rem 0;
+}
+
+.contact-confirmation div p:last-child {
+  text-align: center;
+}

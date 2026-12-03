@@ -147,12 +147,25 @@ nav ul li:hover {
 .main-section {
   background-color: var(--second-color);
 }
-.about-us {
+
+#pageVisits {
+  background-color: var(--second-color);
+}
+
+#pageVisits section {
+  text-align: center;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  box-shadow: 0px 3px 7px rgba(0, 0, 0, 0.4);
+}
+
+/* LANDING SECTION */
+.about-us, .contact-confirmation {
   padding: 1rem;
 }
 
 .about-us,
-.services {
+.services, .contact-confirmation {
   display: grid;
   grid-template-columns: 1fr;
   padding: 1rem;
@@ -172,7 +185,7 @@ nav ul li:hover {
 }
 
 .about-us h2,
-.services h2 {
+.services h2, .contact-confirmation h2 {
   grid-row: 1;
   margin-bottom: 1rem;
 }
@@ -260,15 +273,4 @@ footer a {
   text-align: right;
   text-decoration: none;
   color: var(--second-color);
-}
-
-#pageVisits {
-  background-color: var(--second-color);
-}
-
-#pageVisits section {
-  text-align: center;
-  margin-bottom: 1rem;
-  padding: 1rem;
-  box-shadow: 0px 3px 7px rgba(0, 0, 0, 0.4);
 }
