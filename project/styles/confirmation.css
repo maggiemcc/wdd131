@@ -25,7 +25,3 @@
 .contact-confirmation div p {
   margin: 0.5rem 0;
 }
-
-.contact-confirmation div p:last-child {
-  text-align: center;
-}
