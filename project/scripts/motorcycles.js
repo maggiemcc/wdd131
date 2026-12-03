@@ -51,6 +51,7 @@ const bikes = [
 
 
 let bikeGrid = document.querySelector(".motorcycles-container");
+let activeBikes = document.querySelector("#active-bikes");
 
 
 function createBikeCards(chosenbikes) {
@@ -75,25 +76,30 @@ createBikeCards(bikes);
 
 // Filter Bikes by Company
 document.querySelector("#all").addEventListener('click', () => {
+    activeBikes.textContent = "";
     createBikeCards(bikes);
 });
 
 document.querySelector("#yamaha").addEventListener('click', () => {
+    activeBikes.textContent = "Yamaha ";
     let yamahaBikes = bikes.filter(bike => bike.company === "Yamaha");
     createBikeCards(yamahaBikes);
 });
 
 document.querySelector("#ducati").addEventListener('click', () => {
+    activeBikes.textContent = "Ducati ";
     let ducatiBikes = bikes.filter(bike => bike.company === "Ducati");
     createBikeCards(ducatiBikes);
 });
 
 document.querySelector("#harley-davidson").addEventListener('click', () => {
+    activeBikes.textContent = "Harley-Davidson ";
     let harleyBikes = bikes.filter(bike => bike.company === "Harley-Davidson");
     createBikeCards(harleyBikes);
 });
 
 document.querySelector("#honda").addEventListener('click', () => {
+    activeBikes.textContent = "Honda ";
     let hondaBikes = bikes.filter(bike => bike.company === "Honda");
     createBikeCards(hondaBikes);
 });
