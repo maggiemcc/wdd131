@@ -21,7 +21,7 @@
 .service img {
     width: 100%;
     height: auto;
-    border-radius: 8px;
+    border-radius: 8px 8px 0 0;
 }
 
 .service h5 {

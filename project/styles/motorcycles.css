@@ -1,0 +1,38 @@
+.motorcycles-section {
+  padding: 1rem;
+}
+
+.motorcycles-section h2 {
+    margin-bottom: 1rem;
+}
+
+.motorcycles-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+    width: 100%;
+}
+
+.motorcycles-container section {
+    width: auto;
+    max-width: 400px;
+    border: 1px solid #ccc;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 2px 3px 7px rgba(0, 0, 0, .4);
+}
+
+.motorcycles-container section span {
+    font-weight: bold;
+}
+
+.motorcycles-container section img {
+    width: 100%;
+    height: auto;
+    max-height: 195px;
+    object-fit: cover;
+    object-position: center;
+    margin-top: 1rem;
+    border-radius: 0 0 8px 8px;
+}
+

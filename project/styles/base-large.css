@@ -88,6 +88,11 @@
     margin: auto;
     margin-bottom: 1rem;
     max-width: 1000px;
+    order: 1;
+  }
+
+  .bikes-section h3 {
+    order: 2;
   }
 
   .bikes-section img {
@@ -97,7 +102,7 @@
     object-position: center;
   }
 
-  .contact-section {
+  .contact-section, .motorcycles-section {
    text-align: center;
   }
 

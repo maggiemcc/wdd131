@@ -180,15 +180,21 @@ nav ul li:hover {
   width: 100%;
   padding: 1rem;
   text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
 }
 
 .bikes-section div {
   display: grid;
   grid-template-columns: 1fr;
   contain: content;
+  width: 100%;
   grid-gap: 1rem;
+  margin: auto;
   margin-top: 2rem;
   margin-bottom: 1rem;
+  order: 2;
 }
 
 .bikes-section img {
@@ -196,10 +202,21 @@ nav ul li:hover {
   max-width: 500px;
   margin: auto;
 }
+.bikes-section h3 {
+    order: 1;
+    margin: 1rem auto;
+    width: 100%;
+}
 
 .bikes-section h3 a {
   color: white;
   text-decoration: none;
+}
+
+.bikes-section h3 a:hover {
+  background-color: var(--accent-color);
+  padding: 1rem;
+  border-radius: 10px;
 }
 
 
