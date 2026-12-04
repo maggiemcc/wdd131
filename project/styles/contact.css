@@ -94,7 +94,7 @@ input[type="submit"] {
   max-width: 600px;
   margin: 1rem auto;
   cursor: pointer;
-  text-transform: uppercase;
+  /* text-transform: uppercase; */
 }
 
 
